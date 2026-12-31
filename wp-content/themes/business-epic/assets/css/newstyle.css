@@ -1,0 +1,323 @@
+/*
+Theme Name: Business Epic
+Theme URI: https://www.amplethemes.com/downloads/business-epic/
+Author: Ample Themes
+*/
+
+a {
+    color: #ea913f !important;
+}
+.statesiteurl {
+    color: #ea913f !important;
+}
+.menu-heading a {
+
+    color: yellow !important;
+}
+.main-header1 {
+    background: #111 !important;
+}
+div.wpcf7-validation-errors, div.wpcf7-acceptance-missing {
+    color: #fff !important;
+}
+.top-header-contact-info .top-header-lag-translator ul li:first-child{
+	border-left:none !important;
+}
+.top-header-contact-info .top-header-lag-translator ul li{
+	border-left:1px solid #272727 !important
+}
+header-search.header-font-block ul li > ul > li.site-color-selected ul li {
+    padding: 0;
+    border-right: none !important;
+}
+.header-search.header-font-block ul li > ul > li {
+    border-right: none;
+    padding: 0 15px 0 0px;
+    border-right: none !important;
+}
+.main-header.navbar-fixed-top{
+	background: #000 !important;
+}
+.top-header.gov-top-header #google_language_translator select.goog-te-combo{
+	color: #ea913f !important;
+}
+.header-search.header-font-block ul li span a i.fa-search:before{
+	color: #ea913f !important;
+}
+.header-search.header-font-block ul li{
+	border-right: 1px solid #272727 !important;
+}
+.menu-main-menu-container {
+    /*background-color: #000 !important;*/
+    color: #fff !important;
+    /* margin-top: 27px; */
+}
+.site-header{
+	
+	 background-color: #000 !important;
+    color: #fff !important;
+}
+.vc_custom_1536055479735 {
+    background-color: #000 !important;
+}
+.vc_custom_1536662075453 {
+    background-color: #000 !important;
+	color: #fff !important;
+}
+/*h1, h2, h3,h4,h5,h6,p, ol, ul, td{color: #fff !important;}*/
+
+.vc_tta-panel-body {
+    background-color: #000 !important;
+}
+
+.vc_tta-panel-heading  {
+    background-color: #161414 !important;
+}
+
+.vc_row.wpb_row.vc_row-fluid.vc_custom_1536662137752.vc_row-has-fill {
+    background-color: #000 !important;
+}
+.vc_tta-tab a{ background-color: #161414 !important;}
+
+.vc_custom_1536662554111 {
+   background-color: #000 !important;
+}
+.top-header{ background-color: #000 !important;}
+.sub-menu li {
+    background-color: #000 ;
+}
+.main-nav ul li {
+    border-top: 1px solid rgba(244, 240, 242, 0.66);
+    /* border-bottom: 1px solid #ccc; */
+}
+.tenderslnk{ background-color: #000 !important; }
+.impnotelink{ background-color: #000 !important; }
+.site-content{background-color: #000 !important;}
+article {
+    background-color: #000 !important;
+}
+.sidebar  {
+    background-color: #000 !important;
+    border: 1px solid #fff;
+}
+.sidebar section.widget {
+    background-color: #000 !important;
+   
+}
+.wpb_column.vc_column_container.vc_col-sm-12 {
+    background-color: #000;
+}
+ol.data_ol {
+    color: #fff !important;
+}
+.liststyle li:nth-child(even) {
+    background-color: #000;
+}
+tr:nth-child(even) {
+    background-color: #000;
+}
+tr {
+    background-color: #000;
+}
+
+.list li {
+    background-color: #333 !important;
+    color: #4d90fe !important;
+}
+.main-header {
+    /*background-color: #000 !important;*/
+}
+.vc_row.wpb_row.vc_row-fluid.top-bar {
+    background-color: #000 !important;
+}
+.fa-search:before {
+   
+    color: #fff !important;
+}
+td {
+    border: 1px solid #fff!important;
+ 
+}
+.search-option button {
+	
+	    background: #000 !important;
+}
+/*input#search {
+	    border: 1px solid #000;
+}*/
+
+.vc_custom_1566277437445 {
+    background-color: #ea913f !important;
+}
+.vc_row.wpb_row.vc_row-fluid.vc_custom_1566300511559.vc_row-has-fill {
+    background: #000 !important;
+}
+/*section.middle-footer {
+    background: #000;
+}*/
+.ample-business-topfooter{
+    background: #ea913f !important
+}
+.firstcol.wpb_column.vc_column_container.vc_col-sm-3 {
+	
+	background: #195b11 !important;
+}
+.orgcol .wpb_wrapper {
+    background: #195b11 !important;
+}
+/*.news-slider {
+ background: #195b11 !important;
+}*/
+.document-section-content ul li a,
+.news-section-content ul li a,
+.punjab-gov-important-links ul li a{
+	color: #000 !important;
+}
+ol.breadcrumb.trail-items {
+    background: none !important; 
+}
+.breadcrumbs {
+    background: #ea913f  !important;
+}
+li.trail-item.trail-end {
+    color: #ea913f !important;
+}
+.vc_custom_1587622339469{
+	background-color:#000 !important;
+}
+.press-news-section .firstcol.one-col .vc_column-inner > .wpb_wrapper, 
+.press-news-section .firstcol.three-col .vc_column-inner > .wpb_wrapper,
+.press-news-section .firstcol.two-col .vc_column-inner > .wpb_wrapper{
+	box-shadow: none;
+}
+.two-col h2.widget-title{
+	background: #ea913f !important;
+}
+.glance-listing ul li{
+	color: #000;
+}
+.pressrel,
+.info-section.footerwidgets{
+	background: #ca6100;
+}
+h2.widget-title.important-links{
+	background: #ca6100 !important;
+}
+.pressrel h2.widget-title{
+	background: none;
+}
+.vc_custom_1586513311402{
+	background-color: #000 !important;
+}
+.main-boxes a{
+	color: #000 !important;
+}
+.info-section.footerwidgets li a,
+.row.footerwidgets ul li a{
+    color: #fff!important;
+}
+.info-section ul.owl-stage li.owl-item{
+	border-right: 1px solid #ef7402;
+}
+.site-footer.bottom-footer {
+    background: #e87d1a !important;
+}
+#mega-menu-wrap-primary #mega-menu-primary li.mega-menu-item.notice-board > a.mega-menu-link:before{
+	color: #fff !important;
+}
+#mega-menu-wrap-primary #mega-menu-primary > li.mega-menu-flyout ul.mega-sub-menu{
+	background: #111;
+}
+#mega-menu-wrap-primary #mega-menu-primary > li.mega-menu-flyout ul.mega-sub-menu li.mega-menu-item a.mega-menu-link{
+	border-bottom:1px solid #252525;
+}
+.breadcrumb .trail-items li a,
+.breadcrumb .trail-items li span,
+.breadcrumb .trail-items li:after{
+	color: #fff !important;
+}
+.sidebar{
+	border: none;
+}
+.text-formating h2.vc_custom_heading,
+.text-formating .wpb_wrapper h3.vc_custom_heading,
+.text-formating .wpb_wrapper .title-heading,
+.text-formating header.portlet-topper h1.portlet-title, 
+.text-formating.all-departments h1{
+	color: #ea913f;
+	border-bottom: 1px solid #ea913f;
+}
+.text-inner-formating .wpb_wrapper h2{
+	color: #ea913f !important;
+	border-bottom: 1px solid #ea913f;
+	padding-bottom: 10px;
+	margin-bottom: 30px;
+}
+h4.external-web-portal {
+    color: #ea913f;
+}
+.header-search .top-search{
+	background: #ea913f;
+	border: 1px solid #ffc692;
+}
+.text-formating.all-departments h1{
+	color: #ea913f !important;
+	border-bottom: 1px solid #ea913f !important;
+} 
+.text-formating .wpb_wrapper .title-heading b,
+.wpb_single_image h2.wpb_heading.wpb_singleimage_heading,
+.text-formating .wpb_content_element .wpb_wrapper h5,
+.text-formating .wpb_content_element .wpb_wrapper .imgtxthead1{
+	color: #ea913f;
+}
+.text-formating .wpb_wrapper .txtprofile, 
+.text-formating .wpb_wrapper p,
+.text-formating .wpb_wrapper table tr td,
+.text-formating.text-inner-formating .actimagetable tbody tr th, 
+.text-formating.text-inner-formating .customtbl tbody tr th{
+	color: #fff;
+}
+.text-formating.all-departments table tr td a,
+.r-tabs .r-tabs-nav .r-tabs-anchor{
+	color: #fff !important;
+}
+.r-tabs .r-tabs-nav .r-tabs-tab{
+	background-color: #ea913f !important;
+}
+.r-tabs {
+    background-color: #ea913f !important;
+    border-top: 1px solid #ea913f !important;
+    border-right: 1px solid #ea913f !important;
+    border-left: 1px solid #ea913f !important;
+    border-bottom: 1px solid #ea913f !important;
+}
+.r-tabs .r-tabs-nav .r-tabs-state-active .r-tabs-anchor{
+	color: #ea913f !important;
+}
+.r-tabs-panel table tr td,
+ul.simple-sitemap-page li{
+	color: #fff;
+}
+ul.simple-sitemap-page li a {
+    color: #fff !important;
+}
+@media only screen and (max-width : 991px) {
+	.device-top-right-block {
+		border-top: 1px solid #272727;
+	}
+}
+@media only screen and (max-width : 767px) {
+	.r-tabs .r-tabs-accordion-title .r-tabs-anchor{
+		background: #ea913f !important;
+		color: #fff !important;
+	}
+	.r-tabs .r-tabs-accordion-title.r-tabs-state-active .r-tabs-anchor{
+		 background: #f97e0d !important;
+	}
+	#mega-menu-wrap-primary .mega-menu-toggle + #mega-menu-primary{
+	  background: #000;
+	}
+	#mega-menu-wrap-primary #mega-menu-primary li.mega-menu-item a.mega-menu-link:before{
+		color:#fff;
+	}
+}
