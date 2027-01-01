@@ -2232,7 +2232,7 @@ h2.resp-accordion:first-child {
   a.mega-menu-link:before {
   content: "";
   display: inline-block;
-  background: url(../../uploads/2019/08/001-home-button.png) no-repeat
+  background: url(/wp-content/uploads/2019/08/001-home-button.png) no-repeat
     center center;
   margin-top: 12px;
   height: 12px;
@@ -2288,7 +2288,7 @@ h2.widget-title.important-links {
   > a.mega-menu-link:before {
   content: "";
   display: inline-block;
-  background: url(../../uploads/2019/08/punjab-map-outline-png.png)
+  background: url(/wp-content/uploads/2019/08/punjab-map-outline-png.png)
     no-repeat center center;
   height: 14px;
   background-size: cover;
@@ -2311,7 +2311,7 @@ h2.widget-title.important-links {
   > a.mega-menu-link:before {
   content: "";
   display: inline-block;
-  background: url(../../uploads/2019/08/002-support.png) no-repeat center
+  background: url(/wp-content/uploads/2019/08/002-support.png) no-repeat center
     center;
   height: 14px;
   background-size: cover;
@@ -2325,7 +2325,7 @@ h2.widget-title.important-links {
   > a.mega-menu-link:before {
   content: "";
   display: inline-block;
-  background: url(../../uploads/2021/02/policy-icon-1.png) no-repeat
+  background: url(/wp-content/uploads/2021/02/policy-icon-1.png) no-repeat
     center center;
   height: 14px;
   background-size: cover;
@@ -2339,7 +2339,7 @@ h2.widget-title.important-links {
   > a.mega-menu-link:before {
   content: "";
   display: inline-block;
-  background: url(../../uploads/2021/02/news-icon.png) no-repeat center
+  background: url(/wp-content/uploads/2021/02/news-icon.png) no-repeat center
     center;
   height: 14px;
   background-size: cover;
@@ -2353,7 +2353,7 @@ h2.widget-title.important-links {
   > a.mega-menu-link:before {
   content: "";
   display: inline-block;
-  background: url(../../uploads/2019/08/img_234315.png) no-repeat center
+  background: url(/wp-content/uploads/2019/08/img_234315.png) no-repeat center
     center;
   height: 14px;
   background-size: cover;
@@ -2364,7 +2364,7 @@ h2.widget-title.important-links {
 .about a::before {
   content: "";
   display: block;
-  background: url(../../uploads/2019/08/003-gallery.png) no-repeat center;
+  background: url(/wp-content/uploads/2019/08/003-gallery.png) no-repeat center;
   height: 31px;
   background-size: 27px 25px;
 }
@@ -2374,7 +2374,7 @@ h2.widget-title.important-links {
   a.mega-menu-link:before {
   content: "";
   display: inline-block;
-  background: url(../../uploads/2019/08/005-writing.png) no-repeat center
+  background: url(/wp-content/uploads/2019/08/005-writing.png) no-repeat center
     center;
   height: 15px;
   background-size: cover;
@@ -2710,25 +2710,25 @@ li > ul {
 }
 @font-face {
   font-family: Andes;
-  src: url("assets/fonts/Andes W04 Book.ttf");
+  src: url(assets/fonts/Andes W04 Book.ttf);
 }
 @font-face {
   font-family: Conv_ROCKEB;
-  src: url("assets/fonts/ROCKEB.eot");
-  src: local("â˜º"), url("assets/fonts/ROCKEB.woff") format("woff"),
-    url("assets/fonts/ROCKEB.ttf") format("truetype"),
-    url("assets/fonts/ROCKEB.svg") format("svg");
+  src: url(assets/fonts/ROCKEB.eot);
+  src: local("â˜º"), url(assets/fonts/ROCKEB.woff) format("woff"),
+    url(assets/fonts/ROCKEB.ttf) format("truetype"),
+    url(assets/fonts/ROCKEB.svg) format("svg");
   font-weight: 400;
   font-style: normal;
 }
 @font-face {
   font-family: robotoregular;
-  src: url("assets/fonts/Roboto-Regular-webfont.eot");
-  src: url("assets/fonts/Roboto-Regular-webfont.eot")
+  src: url(assets/fonts/Roboto-Regular-webfont.eot);
+  src: url(assets/fonts/Roboto-Regular-webfont.eot)
       format("embedded-opentype"),
-    url("assets/fonts/Roboto-Regular-webfont.woff") format("woff"),
-    url("assets/fonts/Roboto-Regular-webfont.ttf") format("truetype"),
-    url("assets/fonts/Roboto-Regular-webfont.svg") format("svg");
+    url(assets/fonts/Roboto-Regular-webfont.woff) format("woff"),
+    url(assets/fonts/Roboto-Regular-webfont.ttf) format("truetype"),
+    url(assets/fonts/Roboto-Regular-webfont.svg) format("svg");
   font-weight: 400;
   font-style: normal;
 }
