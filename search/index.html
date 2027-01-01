@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Search – Government of Punjab, India</title>
+<meta name="description" content="Government of Punjab, India — services, departments, notifications, tenders and documents.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700&family=Noto+Sans+Gurmukhi:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#15181d; --muted:#5a6472; --line:#d6dae0; --blue:#14508c; --navy:#0b3a6f;
+  --panel:#f2f4f7; --focus:#ffbf47;
+}
+*{box-sizing:border-box}
+html{font-size:100%;-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);
+  font-family:Archivo,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  font-size:1rem;line-height:1.5}
+a{color:var(--blue);text-underline-offset:2px}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--focus);outline-offset:0}
+img{display:block;max-width:100%}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* tricolour rule */
+.tricolour{height:4px;display:flex}
+.tricolour i{flex:1}
+.tricolour i:nth-child(1){background:#ff9933}
+.tricolour i:nth-child(2){background:#ffffff;border-top:1px solid #e6e6e6;border-bottom:1px solid #e6e6e6}
+.tricolour i:nth-child(3){background:#138808}
+
+/* top bar */
+.govbar{background:var(--navy);color:#dbe6f3;font-size:.8125rem}
+.govbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:36px;flex-wrap:wrap}
+.govbar a{color:#dbe6f3;text-decoration:none}
+.govbar a:hover{text-decoration:underline}
+.govbar nav{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.fs{display:flex;align-items:center;gap:2px}
+.fs button{font:inherit;color:inherit;background:none;border:0;padding:4px 6px;cursor:pointer}
+.fs button[aria-pressed="true"]{color:#fff;font-weight:700}
+
+/* masthead */
+.masthead{display:grid;grid-template-columns:1fr auto;gap:10px 12px;align-items:center;padding:12px 16px}
+.brand{grid-column:1;grid-row:1}
+.menu-btn{grid-column:2;grid-row:1}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit;flex:1;min-width:0}
+.emblem{background:var(--navy);padding:6px;flex:none}
+.emblem img{height:52px;width:auto}
+.brand-text strong{display:block;font-size:1.375rem;line-height:1.1;font-weight:700;letter-spacing:-.01em}
+.brand-text span{display:block;font-size:.9375rem;color:var(--muted);font-family:'Noto Sans Gurmukhi',sans-serif}
+.search{grid-column:1 / -1;grid-row:2;display:flex;gap:0;max-width:none}
+.search input{flex:1;min-width:0;font:inherit;font-size:1rem;padding:10px 12px;border:2px solid var(--ink);border-right:0;border-radius:0;background:#fff}
+.search button{font:inherit;font-weight:600;padding:10px 18px;border:2px solid var(--ink);background:var(--ink);color:#fff;cursor:pointer}
+.search button:hover{background:#000}
+.menu-btn{display:inline-flex;align-items:center;gap:8px;font:inherit;font-weight:600;font-size:.9375rem;
+  padding:10px 14px;border:2px solid var(--ink);background:#fff;color:var(--ink);cursor:pointer}
+.menu-btn::after{content:"";width:14px;height:2px;background:var(--ink);box-shadow:0 -5px 0 var(--ink),0 5px 0 var(--ink)}
+
+/* nav */
+.mainnav{display:none;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#fff}
+.mainnav.open{display:block}
+.mainnav ul{list-style:none;margin:0;padding:0}
+.mainnav li{border-bottom:1px solid var(--line)}
+.mainnav a{display:block;padding:13px 16px;text-decoration:none;color:var(--ink);font-weight:600;font-size:1rem}
+.mainnav a:hover{background:var(--panel)}
+
+/* sections */
+main{padding-bottom:8px}
+section{padding:24px 0 0}
+h1,h2,h3{font-weight:700;letter-spacing:-.01em}
+h2{font-size:1.375rem;margin:0 0 4px;padding-bottom:8px;border-bottom:2px solid var(--navy)}
+.sec-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-bottom:2px solid var(--navy);margin-bottom:0}
+.sec-head h2{border:0;padding:0;margin:0}
+.sec-head a{font-size:.875rem;font-weight:600;white-space:nowrap}
+
+/* quick tasks */
+.tasks{padding-top:20px}
+.tasks ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.tasks a{display:block;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-left:4px solid var(--navy);
+  padding:12px 12px;min-height:64px}
+.tasks a:hover{background:var(--panel)}
+.tasks strong{display:block;font-size:.9375rem;line-height:1.25}
+.tasks span{display:block;font-size:.8125rem;color:var(--muted);margin-top:2px}
+
+/* lists */
+.list{list-style:none;margin:0;padding:0}
+.list li{display:flex;justify-content:space-between;gap:12px;align-items:baseline;padding:10px 0;border-bottom:1px solid var(--line)}
+.list a{font-size:1rem}
+.list .meta{font-size:.8125rem;color:var(--muted);white-space:nowrap;font-variant-numeric:tabular-nums}
+
+/* glance */
+.glance dl{margin:8px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:0 24px}
+.glance div{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--line)}
+.glance dt{font-size:.875rem;color:var(--muted)}
+.glance dd{margin:0;font-weight:600;font-size:.9375rem;text-align:right}
+
+/* departments */
+details.deps{margin-top:10px}
+details.deps summary{cursor:pointer;font-weight:600;color:var(--blue);padding:6px 0}
+.dep-list{list-style:none;margin:8px 0 0;padding:0;columns:1}
+.dep-list li{padding:7px 0;border-bottom:1px solid var(--line)}
+.dep-list a{font-size:.9375rem}
+
+/* links grid */
+.linklist{list-style:none;margin:8px 0 0;padding:0;display:grid;grid-template-columns:1fr;gap:0}
+.linklist li{border-bottom:1px solid var(--line)}
+.linklist a{display:block;padding:11px 0;font-size:.9375rem}
+
+/* leaders */
+.leaders{display:grid;grid-template-columns:1fr;gap:12px;margin-top:10px}
+.leaders article{display:flex;align-items:center;gap:12px;border:1px solid var(--line);padding:10px}
+.leaders img{width:64px;height:64px;object-fit:cover;object-position:top center;flex:none}
+.leaders .role{font-size:.8125rem;color:var(--muted)}
+.leaders .name{display:block;font-weight:600;font-size:1rem;text-decoration:none;color:var(--blue)}
+
+/* footer */
+footer{margin-top:32px;background:var(--navy);color:#dbe6f3}
+footer .wrap{padding-top:20px;padding-bottom:24px}
+footer a{color:#dbe6f3}
+.footnav{list-style:none;margin:0 0 16px;padding:0;display:flex;flex-wrap:wrap;gap:6px 18px;font-size:.875rem}
+.footnote{font-size:.8125rem;color:#a9bfd8;line-height:1.5}
+
+@media (min-width:720px){
+  .wrap{padding:0 24px}
+  .masthead{grid-template-columns:auto 1fr auto;padding:18px 24px;gap:24px}
+  .emblem img{height:64px}
+  .brand-text strong{font-size:1.625rem}
+  .search{grid-column:2;grid-row:1;max-width:460px;justify-self:end;width:100%}
+  .menu-btn{display:none}
+  .mainnav{display:block}
+  .mainnav ul{display:flex;flex-wrap:wrap}
+  .mainnav li{border-bottom:0;border-right:1px solid var(--line)}
+  .mainnav li:first-child{border-left:1px solid var(--line)}
+  .mainnav a{padding:11px 18px;font-size:.9375rem}
+  .tasks ul{grid-template-columns:repeat(3,1fr)}
+  .dep-list{columns:2;column-gap:32px}
+  .linklist{grid-template-columns:1fr 1fr;column-gap:32px}
+  .leaders{grid-template-columns:1fr 1fr}
+  .glance dl{grid-template-columns:1fr 1fr}
+}
+@media (min-width:980px){
+  .tasks ul{grid-template-columns:repeat(6,1fr)}
+  .dep-list{columns:3}
+  .linklist{grid-template-columns:repeat(3,1fr)}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="tricolour" aria-hidden="true"><i></i><i></i><i></i></div>
+
+<div class="govbar">
+  <div class="wrap">
+    <span>Government of Punjab, India</span>
+    <nav aria-label="Utility">
+      <a href="#main">Skip to main content</a>
+      <a href="../sitemap/">Sitemap</a>
+      <a href="../contact-us/">Contact us</a>
+      <span class="fs" role="group" aria-label="Text size">
+        <button type="button" data-fs="small" aria-pressed="false">A&minus;</button>
+        <button type="button" data-fs="normal" aria-pressed="true">A</button>
+        <button type="button" data-fs="large" aria-pressed="false">A+</button>
+      </span>
+    </nav>
+  </div>
+</div>
+
+<header>
+  <div class="masthead wrap">
+    <a class="brand" href="../">
+      <span class="emblem"><img src="../wp-content/themes/business-epic/assets/images/punjab-gov.svg" alt=""></span>
+      <span class="brand-text">
+        <strong>Government of Punjab</strong>
+        <span lang="pa">ਪੰਜਾਬ ਸਰਕਾਰ</span>
+      </span>
+    </a>
+    <form class="search" action="search/" method="get" role="search">
+      <label class="visually-hidden" for="q">Search this website</label>
+      <input id="q" name="q" type="search" placeholder="Search this site">
+      <button type="submit">Search</button>
+    </form>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  </div>
+  <nav class="mainnav" id="nav" aria-label="Main">
+    <div class="wrap">
+      <ul>
+        <li><a href="../know-punjab/">About Punjab</a></li>
+        <li><a href="../government/">Government</a></li>
+        <li><a href="../government/departments/">Departments</a></li>
+        <li><a href="../impnotifications/">Notice Board</a></li>
+        <li><a href="http://dipr.punjab.gov.in/?q=press-release">News</a></li>
+        <li><a href="../forms/">Services</a></li>
+        <li><a href="../best-performing-state-under-aif-scheme/">Awards</a></li>
+      </ul>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <h1 style="font-size:1.5rem;margin:20px 0 8px">Search</h1>
+    <form class="search" action="./" method="get" role="search" style="display:flex;max-width:640px">
+      <label class="visually-hidden" for="q2">Search this website</label>
+      <input id="q2" name="q" type="search" placeholder="Search services, documents, departments">
+      <button type="submit">Search</button>
+    </form>
+    <p id="status" style="font-size:.9375rem;color:#5a6472;margin:14px 0 0"></p>
+    <ol id="results" class="list" style="margin:0;padding:0"></ol>
+    <button id="more" type="button" hidden style="font:inherit;font-weight:600;margin:14px 0 0;padding:10px 16px;border:2px solid #15181d;background:#fff;cursor:pointer">Show more results</button>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <ul class="footnav">
+      <li><a href=".././">Home</a></li>
+      <li><a href="../copyrights/">Copyright Policy</a></li>
+      <li><a href="../disclaimer/">Disclaimer</a></li>
+      <li><a href="../website-policies/">Website Policies</a></li>
+      <li><a href="../contact-us/">Contact Us</a></li>
+      <li><a href="../help/">Help</a></li>
+      <li><a href="../web-information-manager/">Web Information Manager</a></li>
+      <li><a href="../original/">Original site</a></li>
+    </ul>
+    <p class="footnote">Content on this website is published and managed by Government of Punjab.<br>
+    Last updated/reviewed on: 22-12-2026</p>
+  </div>
+</footer>
+<script>(function () {
+  var index = null, all = [], shown = 0, PAGE = 40;
+  var qs = new URLSearchParams(location.search);
+  var q = (qs.get('q') || '').trim();
+  var input = document.getElementById('q2');
+  var status = document.getElementById('status');
+  var list = document.getElementById('results');
+  var more = document.getElementById('more');
+  if (input) input.value = q;
+
+  function esc(s) {
+    return s.replace(/[&<>"]/g, function (c) {
+      return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c];
+    });
+  }
+
+  function mark(title, terms) {
+    var t = esc(title);
+    terms.forEach(function (w) {
+      if (w.length < 2) return;
+      var safe = w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      t = t.replace(new RegExp('(' + safe + ')', 'gi'), '<mark>$1</mark>');
+    });
+    return t;
+  }
+
+  function showMore() {
+    var slice = all.slice(shown, shown + PAGE);
+    slice.forEach(function (r) {
+      var li = document.createElement('li');
+      li.innerHTML = '<a href="../' + r.u + '">' + mark(r.t, r.terms) + '</a>';
+      list.appendChild(li);
+    });
+    shown += slice.length;
+    more.hidden = shown >= all.length;
+    status.textContent = all.length + ' page' + (all.length === 1 ? '' : 's') +
+      ' found for \u201c' + q + '\u201d' + (shown < all.length ? ' \u2014 showing ' + shown : '');
+  }
+
+  function run() {
+    if (!q) { status.textContent = 'Type a word to search all 2,749 pages on this site.'; return; }
+    var terms = q.toLowerCase().split(/\s+/).filter(Boolean);
+    all = index.filter(function (r) {
+      var t = r.t.toLowerCase();
+      return terms.every(function (w) { return t.indexOf(w) !== -1; });
+    }).map(function (r) { r.terms = terms; return r; })
+      .sort(function (a, b) {
+        var as = a.t.toLowerCase().indexOf(terms[0]) === 0 ? 0 : 1;
+        var bs = b.t.toLowerCase().indexOf(terms[0]) === 0 ? 0 : 1;
+        return as - bs || a.t.length - b.t.length;
+      });
+    if (!all.length) {
+      status.innerHTML = 'No pages found for \u201c' + esc(q) + '\u201d. Try a shorter word, or browse ' +
+        '<a href="../government/departments/">departments</a>, <a href="../tenders/">tenders</a>, ' +
+        '<a href="../recruitments/">recruitment</a> or <a href="../impnotifications/">notifications</a>.';
+      return;
+    }
+    shown = 0; list.innerHTML = '';
+    showMore();
+  }
+
+  more.addEventListener('click', showMore);
+  fetch('../search-index.json').then(function (r) { return r.json(); }).then(function (j) {
+    index = j; run();
+  }).catch(function () { status.textContent = 'Search could not load. Please try again.'; });
+})();
+</script>
+</body>
+</html>
