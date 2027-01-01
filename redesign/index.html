@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Government of Punjab, India</title>
+<meta name="description" content="Government of Punjab, India — departments, services, notifications, tenders and the state at a glance.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Noto+Serif+Gurmukhi:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#12161b; --muted:#666d76; --rule:#d7d2c5; --paper:#ffffff; --band:#f3f0e7;
+  --navy:#0d2a49; --accent:#b4550f;
+  --serif:'Newsreader',Georgia,serif;
+  --sans:'Archivo',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --pa:'Noto Serif Gurmukhi',serif;
+}
+*{box-sizing:border-box}
+html{font-size:16px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);
+  font-size:.9375rem;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img{display:block;max-width:100%}
+.wrap{max-width:1280px;margin:0 auto;padding:0 40px}
+
+/* utility strip */
+.utility{border-bottom:1px solid var(--rule);font-size:.71875rem;letter-spacing:.08em;
+  text-transform:uppercase;color:var(--muted)}
+.utility .wrap{display:flex;justify-content:space-between;align-items:center;gap:24px;min-height:40px;flex-wrap:wrap}
+.utility nav{display:flex;align-items:center;gap:20px}
+.utility a{text-decoration:none}
+.utility a:hover{color:var(--ink)}
+.fs{display:flex;align-items:center;gap:2px}
+.fs button{font:inherit;letter-spacing:inherit;text-transform:inherit;color:inherit;background:none;
+  border:0;padding:2px 5px;cursor:pointer}
+.fs button:hover{color:var(--ink)}
+.fs button[aria-pressed="true"]{color:var(--ink);border-bottom:1px solid var(--ink)}
+
+/* masthead */
+.masthead .wrap{display:grid;grid-template-columns:auto 1fr auto;gap:26px;align-items:center;
+  padding-top:24px;padding-bottom:20px}
+.emblem-tile{background:var(--navy);padding:12px;display:flex}
+.emblem{height:84px;width:auto}
+.wordmark{margin:0;font-family:var(--serif);font-weight:500;letter-spacing:-.02em;
+  font-size:clamp(2rem,4.6vw,3.6rem);line-height:.96}
+.wordmark em{font-style:italic;font-weight:400}
+.brand-right{text-align:right}
+.gurmukhi{font-family:var(--pa);font-size:1.5rem;line-height:1.15}
+.place{margin-top:6px;font-size:.71875rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+
+/* dateline */
+.dateline{border-top:1px solid var(--ink);border-bottom:1px solid var(--ink)}
+.dateline .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;
+  padding:8px 40px;font-size:.71875rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+
+/* primary nav */
+.primary ul{display:flex;flex-wrap:wrap;list-style:none;margin:0;padding:0}
+.primary li{border-right:1px solid var(--rule)}
+.primary li:first-child{border-left:1px solid var(--rule)}
+.primary a{display:block;padding:14px 24px;font-size:.75rem;letter-spacing:.14em;
+  text-transform:uppercase;text-decoration:none;font-weight:500}
+.primary a:hover{background:var(--ink);color:#fff}
+
+/* lead */
+.lead{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:64px;padding:56px 0 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;
+  border-bottom:2px solid var(--ink);padding-bottom:10px}
+.sec-head h2{margin:0;font-family:var(--serif);font-weight:500;letter-spacing:-.01em;font-size:2.125rem;line-height:1}
+.sec-head a{font-size:.71875rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);text-decoration:none}
+.sec-head a:hover{text-decoration:underline}
+.notices ol{list-style:none;margin:0;padding:0}
+.notices li{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:baseline;
+  padding:13px 0;border-bottom:1px solid var(--rule)}
+.notices li a{font-family:var(--serif);font-size:1.1875rem;line-height:1.3;text-decoration:none}
+.notices li a:hover{text-decoration:underline}
+.size{font-size:.71875rem;color:var(--muted);letter-spacing:.04em;font-variant-numeric:tabular-nums;white-space:nowrap}
+
+/* glance */
+.glance{background:var(--band);padding:26px 28px 12px;align-self:start}
+.glance h2{margin:0 0 6px;font-family:var(--serif);font-weight:500;font-size:1.625rem;line-height:1.1}
+.glance dl{margin:0}
+.glance div{display:flex;justify-content:space-between;align-items:baseline;gap:16px;
+  padding:9px 0;border-bottom:1px solid var(--rule)}
+.glance div:last-child{border-bottom:0}
+.glance dt{font-size:.71875rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.glance dd{margin:0;font-family:var(--serif);font-size:1.375rem;font-variant-numeric:tabular-nums;line-height:1.2}
+.glance dd small{font-family:var(--sans);font-size:.6875rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+
+
+.quick{margin-top:34px;border-top:1px solid var(--ink);padding-top:14px}
+.quick h3{margin:0 0 6px;font-size:.71875rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:500}
+.quick ul{list-style:none;margin:0;padding:0}
+.quick li{border-bottom:1px solid var(--rule)}
+.quick a{display:flex;justify-content:space-between;padding:10px 0;text-decoration:none;
+  font-family:var(--serif);font-size:1.125rem}
+.quick a::after{content:"";width:7px;height:7px;border-right:1px solid var(--muted);border-bottom:1px solid var(--muted);transform:rotate(-45deg) translateY(-2px)}
+.quick a:hover{color:var(--accent)}
+
+/* leaders */
+.leaders{display:grid;grid-template-columns:1fr 1fr;margin-top:56px;border-top:1px solid var(--rule)}
+.leaders article{display:flex;align-items:center;gap:22px;padding:26px 0}
+.leaders article + article{border-left:1px solid var(--rule);padding-left:44px}
+.leaders img{width:92px;height:92px;object-fit:cover;object-position:top center;flex:none}
+.role{font-size:.71875rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.name{margin:4px 0 0;font-family:var(--serif);font-weight:500;font-size:1.5rem;line-height:1.15}
+.name a{text-decoration:none}
+.name a:hover{text-decoration:underline}
+
+/* documents and links */
+.block{padding-top:56px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:0 56px;list-style:none;margin:14px 0 0;padding:0}
+.grid2 li{display:flex;justify-content:space-between;gap:16px;align-items:baseline;
+  padding:12px 0;border-bottom:1px solid var(--rule)}
+.grid2 li a{font-family:var(--serif);font-size:1.0625rem;line-height:1.3;text-decoration:none}
+.grid2 li a:hover{text-decoration:underline}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:0 44px;list-style:none;margin:14px 0 0;padding:0}
+.grid3 li{border-bottom:1px solid var(--rule)}
+.grid3 a{display:block;padding:11px 0;text-decoration:none;font-size:.875rem}
+.grid3 a:hover{color:var(--accent)}
+
+/* footer */
+footer{margin-top:72px;background:var(--navy);color:#dbe3ee}
+footer .wrap{padding-top:34px;padding-bottom:30px}
+.foot-links{display:flex;flex-wrap:wrap;gap:26px;padding-bottom:22px;border-bottom:1px solid rgba(255,255,255,.22);
+  font-size:.71875rem;letter-spacing:.1em;text-transform:uppercase}
+.foot-links a{text-decoration:none}
+.foot-links a:hover{text-decoration:underline}
+.foot-note{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;padding-top:18px;
+  font-size:.8125rem;color:#9db0c8}
+
+@media (max-width:1000px){
+  .lead{grid-template-columns:1fr;gap:40px}
+  .grid3{grid-template-columns:1fr 1fr}
+  .leaders{grid-template-columns:1fr}
+  .leaders article + article{border-left:0;border-top:1px solid var(--rule);padding-left:0}
+}
+@media (max-width:680px){
+  .wrap{padding:0 20px}
+  .dateline .wrap{padding:8px 20px}
+  .masthead .wrap{grid-template-columns:auto 1fr;gap:16px}
+  .brand-right{grid-column:1 / -1;text-align:left;display:flex;align-items:baseline;gap:14px}
+  .emblem{height:52px}
+  .grid2,.grid3{grid-template-columns:1fr}
+  .primary a{padding:12px 14px}
+  .sec-head h2{font-size:1.75rem}
+}
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="utility">
+    <div class="wrap">
+      <a href="#main">Skip to main content</a>
+      <nav aria-label="Utility">
+        <a href="../identify/">Citizen Login</a>
+        <a href="../sitemap/">Sitemap</a>
+        <a href="../help/">Help</a>
+        <span class="fs" role="group" aria-label="Text size">
+          <button type="button" data-fs="small" aria-pressed="false">A−</button>
+          <button type="button" data-fs="normal" aria-pressed="true">A</button>
+          <button type="button" data-fs="large" aria-pressed="false">A+</button>
+        </span>
+      </nav>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="emblem-tile"><img class="emblem" src="img/emblem.svg" alt="State Emblem of India"></div>
+    <h1 class="wordmark">Government of <em>Punjab</em></h1>
+    <div class="brand-right">
+      <div class="gurmukhi" lang="pa">ਪੰਜਾਬ ਸਰਕਾਰ</div>
+      <div class="place">Chandigarh · India</div>
+    </div>
+  </div>
+
+  <div class="dateline">
+    <div class="wrap">
+      <span>Friday, 1 January 2027</span>
+      <span>Last reviewed on 22-12-2026</span>
+    </div>
+  </div>
+
+  <nav class="primary" aria-label="Main">
+    <div class="wrap">
+      <ul>
+        <li><a href="../know-punjab/">About Punjab</a></li>
+        <li><a href="../government/">Government</a></li>
+        <li><a href="../government/departments/">Departments</a></li>
+        <li><a href="../impnotifications/">Notice Board</a></li>
+        <li><a href="http://dipr.punjab.gov.in/?q=press-release">News</a></li>
+        <li><a href="../forms/">Services</a></li>
+        <li><a href="../best-performing-state-under-aif-scheme/">Awards</a></li>
+      </ul>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+  <div class="wrap">
+
+    <section class="lead">
+      <div class="notices">
+        <div class="sec-head">
+          <h2>What&rsquo;s New</h2>
+          <a href="../whats-new/">View all</a>
+        </div>
+        <ol>
+<li><a href="https://github.com/precsion51/punjab-government-website/releases/download/documents-1/772d4715-Corrigendum-13_SDIP-2026.pdf">Corrigendum 13</a><span class="size">141.57 KB</span></li>
+<li><a href="https://github.com/precsion51/punjab-government-website/releases/download/documents-1/98a0ea49-Instructions-dated-09.12.2026-1.pdf">Amendment in the instructions issued by the Punjab Government granting permission to prosecute in corruption cases - reg. no occasion for launching of parallel departmental enquiries or for granting personal hearings.</a><span class="size">2.15 MB</span></li>
+<li><a href="https://github.com/precsion51/punjab-government-website/releases/download/documents-1/ad5cdac4-62.-Instructions-dated-10.08.2026-reg.-Noting-copy-1.pdf">Eradication of Corruption Procedure.</a><span class="size">1.04 MB</span></li>
+<li><a href="https://github.com/precsion51/punjab-government-website/releases/download/documents-1/3da29e0e-Corrigendum-12_SDIP-2026.pdf">Corrigendum 12</a><span class="size">141.33 KB</span></li>
+<li><a href="https://github.com/precsion51/punjab-government-website/releases/download/documents-1/505d6e49-Tender.pdf">ਪੰਜਾਬ ਸਿਵਲ ਸਕੱਤਰੇਤ-1 ਅਤੇ ਪੰਜਾਬ ਸਿਵਲ ਸਕੱਤਰੇਤ-2 ਦੀ ਇਮਾਰਤ ਵਿਖੇ ਦਫ਼ਤਰੀ ਕਮਰਿਆਂ ਵਿੱਚ ਲੱਗੇ ਮੈਲੇ ਕੱਪੜਿਆ ਦੀ ਧੁਲਾਈ ਕਰਵਾਉਣ ਲਈ ਦਰ ਰੇਟ ਨਿਰਧਾਰਤ ਕਰਨ ਲਈ ਰੇਟ ਕੁਟੇਸ਼ਨਾਂ ਦੀ ਮੰਗ ਕਰਨ ਸਬੰਧੀ।</a><span class="size">1.49 MB</span></li>
+<li><a href="https://github.com/precsion51/punjab-government-website/releases/download/documents-1/9928a373-Corrigendum-11_SDIP-2026.pdf">Corrigendum 11</a><span class="size">141.10 KB</span></li>
+<li><a href="https://github.com/precsion51/punjab-government-website/releases/download/documents-1/39f079b5-Corrigendum-10_SDIP-2026.pdf">Corrigendum 10</a><span class="size">141.33 KB</span></li>
+<li><a href="https://github.com/precsion51/punjab-government-website/releases/download/documents-1/665ebdb6-Corrigendum-9_SDIP-2026.pdf">Corrigendum 9</a><span class="size">141.62 KB</span></li>
+<li><a href="https://github.com/precsion51/punjab-government-website/releases/download/documents-1/1efa8ab9-Corrigendum-8_SDIP-2026-1.pdf">Corrigendum 8</a><span class="size">141.33 KB</span></li>
+<li><a href="https://github.com/precsion51/punjab-government-website/releases/download/documents-1/7068b160-PRC-PB-2835.pdf">PRC PB 2835</a><span class="size">233.56 KB</span></li>
+<li><a href="https://github.com/precsion51/punjab-government-website/releases/download/documents-1/af6b87b7-ANNEXURE-I.pdf">ANNEXURE - I</a><span class="size">285.05 KB</span></li>
+<li><a href="https://github.com/precsion51/punjab-government-website/releases/download/documents-2/fdf8ad7f-TERM-CONDITION.pdf">Term &amp; Condition</a><span class="size">730.99 KB</span></li>
+        </ol>
+      </div>
+
+      <aside class="side">
+        <div class="glance">
+          <h2>Punjab at a Glance</h2>
+          <dl>
+<div><dt>Area</dt><dd>50,362 <small>sq km</small></dd></div>
+<div><dt>Population</dt><dd>2.77 <small>crore</small></dd></div>
+<div><dt>Districts</dt><dd>23</dd></div>
+<div><dt>Tehsils</dt><dd>97</dd></div>
+<div><dt>Capital</dt><dd>Chandigarh</dd></div>
+<div><dt>Literacy rate</dt><dd>75.80 <small>%</small></dd></div>
+<div><dt>Density</dt><dd>551 <small>per sq km</small></dd></div>
+<div><dt>Rural population</dt><dd>1.73 <small>crore</small></dd></div>
+          </dl>
+        </div>
+
+        <div class="quick">
+          <h3>Notice Board</h3>
+          <ul>
+            <li><a href="../tenders/">Tenders</a></li>
+            <li><a href="../impnotifications/">Orders / Notifications</a></li>
+            <li><a href="../recruitments/">Recruitment</a></li>
+            <li><a href="../policies/">Policies</a></li>
+          </ul>
+        </div>
+      </aside>
+    </section>
+
+    <section class="leaders" aria-label="Leadership">
+      <article>
+        <img src="img/governor.jpg" alt="Sh. Gulab Chand Kataria">
+        <div>
+          <div class="role">Hon&rsquo;ble Governor</div>
+          <h3 class="name"><a href="../government/whos-who/governor/">Sh. Gulab Chand Kataria</a></h3>
+        </div>
+      </article>
+      <article>
+        <img src="img/chief-minister.jpg" alt="Sh. Bhagwant Mann">
+        <div>
+          <div class="role">Hon&rsquo;ble Chief Minister</div>
+          <h3 class="name"><a href="../government/whos-who/chief-minister/">Sh. Bhagwant Mann</a></h3>
+        </div>
+      </article>
+    </section>
+
+    <section class="block docs">
+      <div class="sec-head">
+        <h2>Documents</h2>
+      </div>
+      <ul class="grid2">
+<li><a href="https://github.com/precsion51/punjab-government-website/releases/download/documents-1/2d3734fb-Calender-2026.pdf">List of Holidays 2026</a><span class="size">3.07 MB</span></li>
+<li><a href="https://github.com/precsion51/punjab-government-website/releases/download/documents-1/87660a09-Punjab-at-Glance-2022-Punjabi-English.pdf">Punjab at Glance -2022 (Punjabi &amp; English)</a><span class="size">4.98 MB</span></li>
+<li><a href="https://github.com/precsion51/punjab-government-website/releases/download/documents-1/0e16dd8e-EconomicSurvey2022-23.pdf">Punjab Economic Survey 2022-23 (Punjabi/English)</a><span class="size">21.01 MB</span></li>
+<li><a href="https://github.com/precsion51/punjab-government-website/releases/download/documents-1/39300e5f-office-procedure-2.pdf">Manual of Office Procedure</a><span class="size">51.31 MB</span></li>
+<li><a href="../document/gradation-list-of-ias-and-pcs-officers-2/">Gradation List of IAS and PCS Officers</a><span class="size">PDF</span></li>
+<li><a href="../document/environmental-and-social-systems-assessment-essa-world-bank-bfair-project/">Environmental and Social Systems Assessment (ESSA) - World Bank BFAIR Project</a><span class="size">PDF</span></li>
+<li><a href="https://github.com/precsion51/punjab-government-website/releases/download/documents-1/62eba309-526-Sewa-Kendra-19-05-22-.pdf">List of Seva Kendras</a><span class="size">1.31 MB</span></li>
+<li><a href="https://github.com/precsion51/punjab-government-website/releases/download/documents-1/904d983b-memorandum-to-GoI.pdf">Memorandum to Government of India A case of Extending Goods and Services Tax (GST) Compensation:Punjab</a><span class="size">432.29 KB</span></li>
+<li><a href="https://github.com/precsion51/punjab-government-website/releases/download/documents-1/cd189517-memorandum-to-GST.pdf">Memorandum to Goods and services Tax Counsil A case of Extending Goods and Services Tax (GST) Compensation:Punjab</a><span class="size">432.34 KB</span></li>
+      </ul>
+    </section>
+
+    <section class="block links">
+      <div class="sec-head">
+        <h2>Important Links</h2>
+      </div>
+      <ul class="grid3">
+<li><a href="https://connect.punjab.gov.in/">Apply services online</a></li>
+<li><a href="https://connect.punjab.gov.in/">Apply Civil Secretariat Pass</a></li>
+<li><a href="https://play.google.com/store/apps/details?id=com.psegs.dgr.punjab_msewa">mSewa Android mobile app</a></li>
+<li><a href="https://apps.apple.com/in/app/punjab-msewa/id1493767393">mSewa IOS mobile app</a></li>
+<li><a href="https://connect.punjab.gov.in/service/grievance/GR1">Lodge Grievance (PGRS)</a></li>
+<li><a href="https://email.gov.in/">Access Government Email</a></li>
+<li><a href="http://pawan.punjab.gov.in/vc">Book VC</a></li>
+<li><a href="../government/departments/department-of-finance/">PFMS - State Directorate, Punjab</a></li>
+<li><a href="https://dsa.punjab.gov.in/CircuitHouse/userDetailsForm">Circuit House Booking</a></li>
+<li><a href="https://egazette.gov.in/">E-Gazette (Govt. of India)</a></li>
+<li><a href="https://dsa.punjab.gov.in/EGazette/finalreport">E-Gazette (Govt. of Punjab)</a></li>
+<li><a href="http://survey.psegs.in/">E-Survey</a></li>
+<li><a href="https://github.com/precsion51/punjab-government-website/releases/download/documents-1/1d03ecc0-E-Participation-Portal-User-Manual.pdf">E-survey User Manual</a></li>
+<li><a href="https://punjab.data.gov.in/">OGD Punjab</a></li>
+<li><a href="https://punjab.ncog.gov.in/admin/gisModule">Punjab GIS Dashboard</a></li>
+<li><a href="https://pbindustries.gov.in/startup/startup_resources;Key=evtRep">Hackathon 21-22 April, 2022</a></li>
+      </ul>
+    </section>
+
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <nav class="foot-links" aria-label="Footer">
+      <a href="../">Home</a>
+      <a href="../copyrights/">Copyright Policy</a>
+      <a href="../disclaimer/">Disclaimer</a>
+      <a href="../website-policies/">Website Policies</a>
+      <a href="../contact-us/">Contact Us</a>
+      <a href="../help/">Help</a>
+      <a href="../web-information-manager/">Web Information Manager</a>
+    </nav>
+    <div class="foot-note">
+      <span>Content on this website is published and managed by Government of Punjab.</span>
+      <span>Last updated/reviewed on: 22-12-2026</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var html = document.documentElement;
+  var buttons = document.querySelectorAll('.fs button');
+  var sizes = { small: '14.5px', normal: '16px', large: '18px' };
+  buttons.forEach(function (b) {
+    b.addEventListener('click', function () {
+      html.style.fontSize = sizes[b.dataset.fs];
+      buttons.forEach(function (o) { o.setAttribute('aria-pressed', String(o === b)); });
+    });
+  });
+})();
+</script>
+</body>
+</html>
